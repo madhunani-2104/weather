@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkyCast | Weather App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+    <h1 id="heading">🌤 SkyCast Weather</h1>
+
+    <div id="search_bar">
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="temperature_display">
+        <h2 id="cityName">--</h2>
+        <img id="icon" class="weather-icon" />
+        <h1 id="temp">--°C</h1>
+        <p id="condition">---</p>
+
+        <button onclick="toggleUnit()">°C / °F</button>
+    </div>
+
+    <div id="Future_data">
+        <h2>5-Day Forecast</h2>
+        <div class="row" id="forecast"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
